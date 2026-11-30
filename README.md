@@ -1,5 +1,7 @@
 # BlobTELEvision
 
+> A project by **GROM** · [grom-books.fr](https://grom-books.fr/)
+
 ![BlobTELEvision splash](assets/blobtelevision-splash.jpg)
 
 **Retro AI video slop emulator.** The little brother of [BlobVision](https://github.com/Nosferatumiamor/BlobVision).
